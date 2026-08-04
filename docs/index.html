@@ -1,0 +1,25 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8"><title>冰与火之舞式中文转换器</title>
+    <script src="/convert.js" />
+  </head>
+  <body>
+    <h1>冰与火之舞式中文生成器</h1>
+    <b>待转换文本：</b>
+    <textarea id="converter_input" row=20 col=100>
+      欢迎使用冰与火之舞式中文生成器。
+      "3-X'1" 发条，但以防你不知道起点与终点之间的距离是地砖长度的整数倍我就放了个会绕着起点旋转的尺子作为参照物 这样的话还能顺便看出起点距离终点具体有多远
+    </textarea>
+    <button type="button" onclick="convertEvent()">
+      转换为冰与火之舞式中文
+    </button>
+    <button type="button" onclick="clearInputEvent()">
+      清空输入框
+    </button>
+    <textarea id="converter_output" readonly row=20 col=100 />
+    此网站可以将正常的中文内容转换为“冰与火之舞式中文”。（实际上就是在匹配冰与火之舞关卡标题的文本前自动加上编号）
+    <br />
+    灵感来源是Yangsy56302制作的冰与火之舞魔改关卡<kbd>"3-X'1" 发条，但以防你不知道起点与终点之间的 PA-X 距离 是地砖长度的整数倍我就放了个会绕着起点旋转的尺子作为参照物 这样的话还能顺便看出起点 PA-X 距离 终点具体有多远</kbd>的标题。
+  </body>
+</html>
